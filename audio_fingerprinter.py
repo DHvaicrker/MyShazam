@@ -10,7 +10,7 @@ class AudioFingerprinter:
         # fixed for each audio file to ensure a bin #100 represent X freq across all audios
         self.SAMPLE_RATE = 44100
         self.N_FFT = 2048
-        self.constellation_map_by_time,self.constellation_map_list =self.calculate_peak_freq()
+        self.constellation_map_by_time,self.constellation_map_list =self._calculate_peak_freq()
         self.hashes = self._calculate_hash()
     def _calculate_hash(self):
         """calculate and return a list of (hash,time of anchor point) pairs assuming self.calculate_peak_freq() was called before."""
@@ -51,10 +51,7 @@ class AudioFingerprinter:
         return hashes
 
 
-
-
-
-    def calculate_peak_freq(self):
+    def _calculate_peak_freq(self):
         """calculate the peak frequencies  magnitude
          1. local Maxima magnitude >neighbor magnitude
          2. density Criterion (Keep strongest peaks per time range)
