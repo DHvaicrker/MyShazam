@@ -3,6 +3,13 @@
 ## Overview
 This project implements a Shazam-like audio search algorithm based on the paper ["An Industrial-Strength Audio Search Algorithm"](https://github.com/papers-we-love/papers-we-love/blob/main/audio_comp_sci/shazam-audio-search-algorithm.pdf). The system fingerprints audio files, stores their hashes in a database, and matches user-recorded audio against the database to identify the closest matching song.
 
+## Demo
+The demonstration below illustrates the system identifying 'Viva La Vida' from a 10-second microphone recording.
+To verify robustness, the sample includes significant background noise (speech and ambient sound).
+The algorithm successfully filters the noise and matches the audio against the pre-indexed database.
+
+![Shazam Algorithm Demo](demo.gif)
+
 ## Features
 - **Audio Fingerprinting**: Extracts unique frequency-time peak pairs (constellation map) from audio files.
 - **Hashing**: Generates compact hashes from anchor-target point pairs for efficient matching.
