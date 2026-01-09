@@ -79,7 +79,7 @@ class AudioFingerprinter:
         constellation_map_list = []
         constellation_map_by_time= {}
         chunk_size = 50  # Check every ~50 time bins
-        max_peaks_per_chunk = 100 # limit to 100 peaks - sufficent for matching and not large which make the code slow
+        max_peaks_per_chunk = 200 # limit to 300 peaks - sufficent for matching and not large which make the code slow
 
         # apply the density check - fmake sure that every chunk_size there is a peak - so even in a silence part we would take peaks
         for t_start in range(0,  magnitude.shape[1], chunk_size):
