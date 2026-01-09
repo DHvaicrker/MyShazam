@@ -1,7 +1,7 @@
 # Shazam-Like Audio Search Algorithm
 
 ## Overview
-This project implements a Shazam-like audio search algorithm based on the paper ["An Industrial-Strength Audio Search Algorithm"](https://github.com/papers-we-love/papers-we-love/blob/main/audio_comp_sci/shazam-audio-search-algorithm.pdf). The system fingerprints audio files, stores their hashes in a database, and matches user-recorded audio against the database to identify the closest matching song.
+This project implements a Shazam-like audio search algorithm based on the paper ["An Industrial-Strength Audio Search Algorithm"](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf). The system fingerprints audio files, stores their hashes in a database, and matches user-recorded audio against the database to identify the closest matching song.
 
 ## Demo
 The demonstration below illustrates the system identifying 'Viva La Vida' from a 10-second microphone recording.
@@ -56,4 +56,4 @@ pip install -r requirements.txt
 3. Follow the prompts to record audio and identify the song.
 
 ## References
-- ["An Industrial-Strength Audio Search Algorithm"](https://github.com/papers-we-love/papers-we-love/blob/main/audio_comp_sci/shazam-audio-search-algorithm.pdf) by Avery Li-Chun Wang.
+- ["An Industrial-Strength Audio Search Algorithm"](https://www.ee.columbia.edu/~dpwe/papers/Wang03-shazam.pdf) by Avery Li-Chun Wang.
