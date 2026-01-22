@@ -40,7 +40,7 @@ The algorithm successfully filters the noise and matches the audio against the p
 
 ## Requirements
 - Python 3.8+
-- Libraries: `librosa`, `numpy`, `scipy`, `sounddevice`, `matplotlib`
+- Libraries: librosa, numpy, scipy, sounddevice
 
 Install dependencies using:
 ```bash
